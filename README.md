@@ -1,56 +1,66 @@
-# SAASKI — Publication
+<h1 align="center">SAASKI</h1>
 
-**Source-Unmodified Acceleration on Apple Silicon via Kernel-Library Interposition (SAASKI): Faster Hybrid-DFT Calculations with VASP**
+<p align="center">
+  <strong>Source-Unmodified Acceleration on Apple Silicon via Kernel-Library Interposition</strong>
+</p>
 
-**Author:** Angze Li
+<p align="center">
+  Faster Hybrid-DFT Calculations with VASP
+</p>
 
-This repository serves as the publication archive for the SAASKI manuscript, including its preprint versions, supporting information, and supplementary benchmark data.
+<p align="center">
+  Angze Li
+</p>
 
-SAASKI is a source-unmodified numerical acceleration framework for VASP on Apple Silicon. It selectively routes BLAS and FFT operations to alternative numerical libraries and reuses FFT plans to improve computational performance while preserving numerical agreement with the reference implementation.
+<p align="center">
+  <a href="chemrxiv-v1/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF-264653?style=flat-square" alt="Manuscript"></a>
+  <a href="chemrxiv-v1/supporting-information.pdf"><img src="https://img.shields.io/badge/Supporting_Information-PDF-264653?style=flat-square" alt="Supporting Information"></a>
+  <a href="chemrxiv-v1/supplement/runs.tsv"><img src="https://img.shields.io/badge/Benchmark_Data-TSV-2A9D8F?style=flat-square" alt="Benchmark Data"></a>
+  <a href="https://github.com/angzeli/vasp-saaski"><img src="https://img.shields.io/badge/Software-GitHub-24292F?style=flat-square&logo=github" alt="Software"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY_4.0-6B7280?style=flat-square" alt="License"></a>
+</p>
+
+---
+
+## Overview
+
+SAASKI is a source-unmodified numerical acceleration framework for VASP on Apple Silicon. Through kernel-library interposition, it selectively routes BLAS and FFT operations to alternative numerical libraries and reuses FFT plans, reducing computational cost without modifying VASP's source code.
+
+This repository serves as the official publication archive for the SAASKI manuscript, preserving versioned preprints, supporting information, and supplementary benchmark data.
 
 ## Publication Versions
 
-| Version | Manuscript | Supporting Information | Supplementary Data | DOI |
-| --- | --- | --- | --- | --- |
-| ChemRxiv v1 | [PDF](chemrxiv-v1/main.pdf) | [PDF](chemrxiv-v1/supporting-information.pdf) | [TSV](chemrxiv-v1/supplement/runs.tsv) | Pending |
+| Version | Manuscript | Supporting Information | Benchmark Data | DOI |
+| :--- | :---: | :---: | :---: | :--- |
+| **ChemRxiv v1** | [PDF](chemrxiv-v1/main.pdf) | [PDF](chemrxiv-v1/supporting-information.pdf) | [TSV](chemrxiv-v1/supplement/runs.tsv) | Pending |
 
-Each directory contains a complete snapshot of the corresponding publication version. Previously released versions are preserved to maintain a consistent and traceable scholarly record.
+Each directory represents a complete snapshot of the corresponding manuscript version. Previously published versions are preserved.
 
-Publication versions are independent of SAASKI software releases.
+Publication versioning is independent of SAASKI software releases.
 
-## Repository Structure
+## Supplementary Materials
 
-```text
-vasp-saaski-publication/
-├── .gitignore
-├── LICENSE
-├── README.md
-├── chemrxiv-v1/
-│   ├── main.pdf
-│   ├── supporting-information.pdf
-│   └── supplement/
-│       └── runs.tsv
-```
+- **Manuscript:** research methodology, implementation, principal results, and discussion.
+- **Supporting Information:** additional implementation details, computational protocols, performance measurements, and numerical validation.
+- **Benchmark Data:** machine-readable records of the timed calculations underlying the reported results.
 
 ## Software and Reproducibility
 
-The software implementation, benchmark infrastructure, numerical validation tools, and technical documentation are maintained separately in the following repositories:
+| Repository | Description |
+| :--- | :--- |
+| [vasp-saaski](https://github.com/angzeli/vasp-saaski) | Numerical kernel interposition, acceleration framework, benchmarks, and validation tools. |
+| [vasp-6.6.1-macos-arm64-port](https://github.com/angzeli/vasp-6.6.1-macos-arm64-port) | Native VASP compilation and execution infrastructure for Apple Silicon. |
 
-- [vasp-saaski](https://github.com/angzeli/vasp-saaski) — SAASKI implementation, numerical kernel interposition, performance benchmarks, and validation.
-- [vasp-6.6.1-macos-arm64-port](https://github.com/angzeli/vasp-6.6.1-macos-arm64-port) — Native VASP compilation and execution infrastructure for macOS on Apple Silicon.
-
-This repository contains publication-ready documents and supplementary materials only. Manuscript development sources and internal working documents are maintained separately.
-
-No licensed VASP source code, executables, or PAW datasets are distributed.
+No licensed VASP source code, executables, or PAW datasets are distributed in this repository.
 
 ## Citation
 
-Please cite the corresponding ChemRxiv preprint or the published journal article when referencing this work.
+Please cite the corresponding ChemRxiv preprint or published journal article when referencing this work.
 
 Formal citation information will be provided upon preprint publication.
 
 ## License
 
-Unless otherwise indicated, original publication materials and supplementary materials in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE).
+Original publication materials are licensed under the [Creative Commons Attribution 4.0 International License](LICENSE), unless otherwise indicated.
 
-Third-party materials remain subject to their respective rights and permissions. The SAASKI software implementation is distributed separately under its own licensing terms.
+Third-party materials and the associated software remain subject to their respective licensing terms.
