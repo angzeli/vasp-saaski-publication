@@ -1,0 +1,20 @@
+# Ignore everything by default.
+*
+
+# Repository metadata.
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+
+# Versioned ChemRxiv publication directories.
+!/chemrxiv-v*/
+
+# Publication documents.
+!/chemrxiv-v*/main.pdf
+!/chemrxiv-v*/supporting-information.pdf
+!/chemrxiv-v*/README.md
+
+# Supplementary materials.
+!/chemrxiv-v*/supplement/
+!/chemrxiv-v*/supplement/runs.tsv
