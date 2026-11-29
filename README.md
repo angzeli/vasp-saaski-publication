@@ -12,11 +12,25 @@ SAASKI is a source-unmodified numerical acceleration framework for VASP on Apple
 
 | Version | Manuscript | Supporting Information | Supplementary Data | DOI |
 | --- | --- | --- | --- | --- |
-
+| ChemRxiv v1 | [PDF](chemrxiv-v1/main.pdf) | [PDF](chemrxiv-v1/supporting-information.pdf) | [TSV](chemrxiv-v1/supplement/runs.tsv) | Pending |
 
 Each directory contains a complete snapshot of the corresponding publication version. Previously released versions are preserved to maintain a consistent and traceable scholarly record.
 
 Publication versions are independent of SAASKI software releases.
+
+## Repository Structure
+
+```text
+vasp-saaski-publication/
+├── .gitignore
+├── LICENSE
+├── README.md
+├── chemrxiv-v1/
+│   ├── main.pdf
+│   ├── supporting-information.pdf
+│   └── supplement/
+│       └── runs.tsv
+```
 
 ## Software and Reproducibility
 

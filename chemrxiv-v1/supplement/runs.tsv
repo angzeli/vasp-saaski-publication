@@ -1,0 +1,162 @@
+# Every timed calculation behind the results of the SAASKI manuscript and its supporting information, one row per calculation.
+# Generated on 28 November 2026 from the per-run extracts of vasp-saaski (docs/data on branch v0.8g-dev at 61342a5: v0.8e-runs.tsv, v0.8f-runs.tsv, v0.8g-converged.tsv, v0.8g-fixed-work.tsv; positions 3-6 of the s331 PBE single point from v0.8g-converged.tsv at 4e558cf, and the powermetrics pair from v0.8g-converged.tsv of release v0.8.1); values are copied unchanged.
+# study: series, r2scan, layout, gpu, ladder, converged, s331, powermetrics (a further converged pair of the vacancy under powermetrics, not one of its calculations in converged). set: for the 12-atom PBE workload of the series, first (replaced by the repeat), repeat-1 (not reported) or repeat-2 (reported); "reported" everywhere else.
+# build: baseline (every rule off) or saaski; for the GPU test, saaski with the GPU path off, forced or region; for the ladder, the executable's step (1 = baseline ... 6 = final configuration).
+# position: place in the run order of the session (A B B A A B for the series; see Section S2.1 for the others). measure: the timer the manuscript reports for that study (loop_plus or elapsed).
+# loop_plus_s: VASP's LOOP+ in seconds; elapsed_s: launch to exit in seconds; scf_steps: self-consistency steps; flagged: yes if a process other than VASP used 30% of a core or more in the record before or after the calculation.
+study	set	system	executable	functional	workload	ncore	build	position	measure	loop_plus_s	elapsed_s	scf_steps	flagged	label
+series	first	b12	vasp_std	PBE	single point	1	baseline	1	loop_plus	28.1428	28.858861	16	yes	Se-b12-pbe-1-A
+series	first	b12	vasp_std	PBE	single point	1	saaski	2	loop_plus	20.4247	21.457748	16	yes	Se-b12-pbe-2-B
+series	first	b12	vasp_std	PBE	single point	1	saaski	3	loop_plus	20.3118	21.279026	16	no	Se-b12-pbe-3-B
+series	first	b12	vasp_std	PBE	single point	1	baseline	4	loop_plus	28.6854	29.342994	16	yes	Se-b12-pbe-4-A
+series	first	b12	vasp_std	PBE	single point	1	baseline	5	loop_plus	28.3259	29.072163	16	yes	Se-b12-pbe-5-A
+series	first	b12	vasp_std	PBE	single point	1	saaski	6	loop_plus	19.2506	20.370306	16	yes	Se-b12-pbe-6-B
+series	reported	b12	vasp_std	HSE06	fixed work	1	baseline	1	loop_plus	5269.7562	5271.678981	2	yes	Se-b12-hse-1-A
+series	reported	b12	vasp_std	HSE06	fixed work	1	saaski	2	loop_plus	1857.1846	1859.262953	2	yes	Se-b12-hse-2-B
+series	reported	b12	vasp_std	HSE06	fixed work	1	saaski	3	loop_plus	1854.1207	1856.153051	2	yes	Se-b12-hse-3-B
+series	reported	b12	vasp_std	HSE06	fixed work	1	baseline	4	loop_plus	5235.5889	5237.576455	2	no	Se-b12-hse-4-A
+series	reported	b12	vasp_std	HSE06	fixed work	1	baseline	5	loop_plus	5237.1091	5239.066393	2	no	Se-b12-hse-5-A
+series	reported	b12	vasp_std	HSE06	fixed work	1	saaski	6	loop_plus	1867.1474	1869.289021	2	no	Se-b12-hse-6-B
+series	reported	g331s	vasp_std	PBE	single point	1	baseline	1	loop_plus	973.5254	982.071644	19	no	Se-g331s-pbe-1-A
+series	reported	g331s	vasp_std	PBE	single point	1	saaski	2	loop_plus	954.5320	963.644462	19	yes	Se-g331s-pbe-2-B
+series	reported	g331s	vasp_std	PBE	single point	1	saaski	3	loop_plus	954.1228	963.102585	19	yes	Se-g331s-pbe-3-B
+series	reported	g331s	vasp_std	PBE	single point	1	baseline	4	loop_plus	973.2614	981.771959	19	yes	Se-g331s-pbe-4-A
+series	reported	g331s	vasp_std	PBE	single point	1	baseline	5	loop_plus	972.9318	981.453335	19	yes	Se-g331s-pbe-5-A
+series	reported	g331s	vasp_std	PBE	single point	1	saaski	6	loop_plus	953.5844	962.606989	19	yes	Se-g331s-pbe-6-B
+series	reported	g331s	vasp_std	HSE06	fixed work	1	baseline	1	loop_plus	1915.2806	1924.121578	2	yes	Se-g331s-hse-1-A
+series	reported	g331s	vasp_std	HSE06	fixed work	1	saaski	2	loop_plus	1028.2960	1037.538664	2	yes	Se-g331s-hse-2-B
+series	reported	g331s	vasp_std	HSE06	fixed work	1	saaski	3	loop_plus	1031.0354	1040.346494	2	yes	Se-g331s-hse-3-B
+series	reported	g331s	vasp_std	HSE06	fixed work	1	baseline	4	loop_plus	1912.5308	1921.306702	2	yes	Se-g331s-hse-4-A
+series	reported	g331s	vasp_std	HSE06	fixed work	1	baseline	5	loop_plus	1918.4164	1927.1945	2	yes	Se-g331s-hse-5-A
+series	reported	g331s	vasp_std	HSE06	fixed work	1	saaski	6	loop_plus	1033.7089	1043.035206	2	yes	Se-g331s-hse-6-B
+series	reported	g331g	vasp_gam	PBE	single point	1	baseline	1	loop_plus	427.3372	431.750711	20	yes	Se-g331g-pbe-1-A
+series	reported	g331g	vasp_gam	PBE	single point	1	saaski	2	loop_plus	405.5465	410.378648	20	yes	Se-g331g-pbe-2-B
+series	reported	g331g	vasp_gam	PBE	single point	1	saaski	3	loop_plus	405.6818	410.511175	20	yes	Se-g331g-pbe-3-B
+series	reported	g331g	vasp_gam	PBE	single point	1	baseline	4	loop_plus	432.4887	436.803274	20	yes	Se-g331g-pbe-4-A
+series	reported	g331g	vasp_gam	PBE	single point	1	baseline	5	loop_plus	428.2891	432.75663	20	yes	Se-g331g-pbe-5-A
+series	reported	g331g	vasp_gam	PBE	single point	1	saaski	6	loop_plus	405.2443	410.047998	20	yes	Se-g331g-pbe-6-B
+series	reported	g331g	vasp_gam	HSE06	fixed work	1	baseline	1	loop_plus	740.5736	745.373614	2	yes	Se-g331g-hse-1-A
+series	reported	g331g	vasp_gam	HSE06	fixed work	1	saaski	2	loop_plus	605.1344	610.504605	2	yes	Se-g331g-hse-2-B
+series	reported	g331g	vasp_gam	HSE06	fixed work	1	saaski	3	loop_plus	604.2076	609.46393	2	yes	Se-g331g-hse-3-B
+series	reported	g331g	vasp_gam	HSE06	fixed work	1	baseline	4	loop_plus	740.9378	745.678963	2	yes	Se-g331g-hse-4-A
+series	reported	g331g	vasp_gam	HSE06	fixed work	1	baseline	5	loop_plus	744.0240	748.833228	2	yes	Se-g331g-hse-5-A
+series	reported	g331g	vasp_gam	HSE06	fixed work	1	saaski	6	loop_plus	604.0712	609.415004	2	yes	Se-g331g-hse-6-B
+series	reported	v331	vasp_gam	PBE	single point	1	baseline	1	loop_plus	476.1428	480.510518	22	yes	Se-v331-pbe-1-A
+series	reported	v331	vasp_gam	PBE	single point	1	saaski	2	loop_plus	445.4695	450.229537	22	yes	Se-v331-pbe-2-B
+series	reported	v331	vasp_gam	PBE	single point	1	saaski	3	loop_plus	447.6523	452.39866	22	yes	Se-v331-pbe-3-B
+series	reported	v331	vasp_gam	PBE	single point	1	baseline	4	loop_plus	474.4658	478.845554	22	yes	Se-v331-pbe-4-A
+series	reported	v331	vasp_gam	PBE	single point	1	baseline	5	loop_plus	473.4741	477.85625	22	yes	Se-v331-pbe-5-A
+series	reported	v331	vasp_gam	PBE	single point	1	saaski	6	loop_plus	446.3763	451.255198	22	yes	Se-v331-pbe-6-B
+series	reported	v331	vasp_gam	HSE06	fixed work	1	baseline	1	loop_plus	733.7557	738.633488	2	yes	Se-v331-hse-1-A
+series	reported	v331	vasp_gam	HSE06	fixed work	1	saaski	2	loop_plus	599.7800	605.067124	2	yes	Se-v331-hse-2-B
+series	reported	v331	vasp_gam	HSE06	fixed work	1	saaski	3	loop_plus	596.1958	601.422288	2	yes	Se-v331-hse-3-B
+series	reported	v331	vasp_gam	HSE06	fixed work	1	baseline	4	loop_plus	727.4604	732.25957	2	yes	Se-v331-hse-4-A
+series	reported	v331	vasp_gam	HSE06	fixed work	1	baseline	5	loop_plus	730.6230	735.384389	2	yes	Se-v331-hse-5-A
+series	reported	v331	vasp_gam	HSE06	fixed work	1	saaski	6	loop_plus	597.7528	603.055132	2	yes	Se-v331-hse-6-B
+series	reported	c14	vasp_std	PBE	single point	1	baseline	1	loop_plus	28.4117	29.106825	19	yes	Se-c14-pbe-1-A
+series	reported	c14	vasp_std	PBE	single point	1	saaski	2	loop_plus	22.2947	23.309124	19	yes	Se-c14-pbe-2-B
+series	reported	c14	vasp_std	PBE	single point	1	saaski	3	loop_plus	22.2590	23.255109	19	no	Se-c14-pbe-3-B
+series	reported	c14	vasp_std	PBE	single point	1	baseline	4	loop_plus	27.9142	28.606551	19	no	Se-c14-pbe-4-A
+series	reported	c14	vasp_std	PBE	single point	1	baseline	5	loop_plus	28.0516	28.67487	19	no	Se-c14-pbe-5-A
+series	reported	c14	vasp_std	PBE	single point	1	saaski	6	loop_plus	22.1411	23.155554	19	no	Se-c14-pbe-6-B
+series	reported	c14	vasp_std	HSE06	fixed work	1	baseline	1	loop_plus	2380.5180	2382.624979	2	no	Se-c14-hse-1-A
+series	reported	c14	vasp_std	HSE06	fixed work	1	saaski	2	loop_plus	1134.2321	1136.426246	2	no	Se-c14-hse-2-B
+series	reported	c14	vasp_std	HSE06	fixed work	1	saaski	3	loop_plus	1132.5686	1134.810802	2	no	Se-c14-hse-3-B
+series	reported	c14	vasp_std	HSE06	fixed work	1	baseline	4	loop_plus	2388.8157	2391.00359	2	no	Se-c14-hse-4-A
+series	reported	c14	vasp_std	HSE06	fixed work	1	baseline	5	loop_plus	2402.8902	2404.985423	2	yes	Se-c14-hse-5-A
+series	reported	c14	vasp_std	HSE06	fixed work	1	saaski	6	loop_plus	1131.0984	1133.359314	2	yes	Se-c14-hse-6-B
+series	reported	s221	vasp_std	PBE	single point	1	baseline	1	loop_plus	328.7938	331.746653	17	no	Se-s221-pbe-1-A
+series	reported	s221	vasp_std	PBE	single point	1	saaski	2	loop_plus	310.3504	313.834792	17	no	Se-s221-pbe-2-B
+series	reported	s221	vasp_std	PBE	single point	1	saaski	3	loop_plus	309.0091	312.449342	17	no	Se-s221-pbe-3-B
+series	reported	s221	vasp_std	PBE	single point	1	baseline	4	loop_plus	328.0739	331.015008	17	no	Se-s221-pbe-4-A
+series	reported	s221	vasp_std	PBE	single point	1	baseline	5	loop_plus	328.4773	331.400613	17	no	Se-s221-pbe-5-A
+series	reported	s221	vasp_std	PBE	single point	1	saaski	6	loop_plus	310.6557	314.156676	17	no	Se-s221-pbe-6-B
+series	reported	s221	vasp_std	HSE06	fixed work	1	baseline	1	loop_plus	24166.0416	24170.867215	2	no	Se-s221-hse-1-A
+series	reported	s221	vasp_std	HSE06	fixed work	1	saaski	2	loop_plus	11363.8027	11368.730638	2	yes	Se-s221-hse-2-B
+series	reported	s221	vasp_std	HSE06	fixed work	1	saaski	3	loop_plus	11340.5167	11345.434413	2	yes	Se-s221-hse-3-B
+series	reported	s221	vasp_std	HSE06	fixed work	1	baseline	4	loop_plus	24270.4354	24275.26807	2	no	Se-s221-hse-4-A
+series	reported	s221	vasp_std	HSE06	fixed work	1	baseline	5	loop_plus	24152.7767	24157.577166	2	yes	Se-s221-hse-5-A
+series	reported	s221	vasp_std	HSE06	fixed work	1	saaski	6	loop_plus	11326.1907	11331.050212	2	no	Se-s221-hse-6-B
+series	repeat-1	b12	vasp_std	PBE	single point	1	baseline	1	loop_plus	26.1786	26.854877	16	yes	Sr-b12-pbe-1-A
+series	repeat-1	b12	vasp_std	PBE	single point	1	saaski	2	loop_plus	18.7439	19.746834	16	yes	Sr-b12-pbe-2-B
+series	repeat-1	b12	vasp_std	PBE	single point	1	saaski	3	loop_plus	18.6949	19.696906	16	yes	Sr-b12-pbe-3-B
+series	repeat-1	b12	vasp_std	PBE	single point	1	baseline	4	loop_plus	25.8209	26.424214	16	yes	Sr-b12-pbe-4-A
+series	repeat-1	b12	vasp_std	PBE	single point	1	baseline	5	loop_plus	25.8945	26.513583	16	yes	Sr-b12-pbe-5-A
+series	repeat-1	b12	vasp_std	PBE	single point	1	saaski	6	loop_plus	18.4928	19.484688	16	yes	Sr-b12-pbe-6-B
+series	repeat-2	b12	vasp_std	PBE	single point	1	baseline	1	loop_plus	25.7906	26.383525	16	no	Sr2-b12-pbe-1-A
+series	repeat-2	b12	vasp_std	PBE	single point	1	saaski	2	loop_plus	18.6102	19.55126	16	no	Sr2-b12-pbe-2-B
+series	repeat-2	b12	vasp_std	PBE	single point	1	saaski	3	loop_plus	18.4779	19.379832	16	no	Sr2-b12-pbe-3-B
+series	repeat-2	b12	vasp_std	PBE	single point	1	baseline	4	loop_plus	25.8880	26.562506	16	no	Sr2-b12-pbe-4-A
+series	repeat-2	b12	vasp_std	PBE	single point	1	baseline	5	loop_plus	25.7824	26.351819	16	no	Sr2-b12-pbe-5-A
+series	repeat-2	b12	vasp_std	PBE	single point	1	saaski	6	loop_plus	18.5113	19.486069	16	no	Sr2-b12-pbe-6-B
+gpu	reported	s221	vasp_std	PBE	single point	1	saaski, GPU off	1	loop_plus	309.8714	313.311835	17	no	Fu-s221-pbe-1-O
+gpu	reported	s221	vasp_std	PBE	single point	1	saaski, GPU forced	2	loop_plus	440.1127	443.736036	17	no	Fu-s221-pbe-2-F
+gpu	reported	s221	vasp_std	PBE	single point	1	saaski, GPU forced	3	loop_plus	440.6316	444.233975	17	no	Fu-s221-pbe-3-F
+gpu	reported	s221	vasp_std	PBE	single point	1	saaski, GPU off	4	loop_plus	310.6998	314.192448	17	no	Fu-s221-pbe-4-O
+gpu	reported	s221	vasp_std	PBE	single point	1	saaski, GPU off	5	loop_plus	309.7078	313.121334	17	no	Fu-s221-pbe-5-O
+gpu	reported	s221	vasp_std	PBE	single point	1	saaski, GPU forced	6	loop_plus	440.9368	444.519827	17	no	Fu-s221-pbe-6-F
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU off	1	loop_plus	959.7365	968.772001	19	yes	Fu-g331s-pbe-1-O
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU forced	2	loop_plus	1199.6393	1208.842654	19	yes	Fu-g331s-pbe-2-F
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU region	3	loop_plus	1019.7466	1029.023135	19	yes	Fu-g331s-pbe-3-R
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU region	4	loop_plus	1021.8268	1030.734549	19	yes	Fu-g331s-pbe-4-R
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU forced	5	loop_plus	1197.0460	1206.337101	19	yes	Fu-g331s-pbe-5-F
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU off	6	loop_plus	954.4749	963.407651	19	yes	Fu-g331s-pbe-6-O
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU off	7	loop_plus	952.0819	961.023477	19	yes	Fu-g331s-pbe-7-O
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU forced	8	loop_plus	1198.3126	1207.629662	19	yes	Fu-g331s-pbe-8-F
+gpu	reported	g331s	vasp_std	PBE	single point	1	saaski, GPU region	9	loop_plus	1021.0654	1030.066228	19	yes	Fu-g331s-pbe-9-R
+layout	reported	b12	vasp_std	PBE	single point	4	baseline	1	loop_plus	26.0360	26.604095	16	no	Fl-b12-pbe-1-A
+layout	reported	b12	vasp_std	PBE	single point	4	saaski	2	loop_plus	17.6033	18.5284	16	no	Fl-b12-pbe-2-B
+layout	reported	b12	vasp_std	PBE	single point	4	saaski	3	loop_plus	17.5013	18.44997	16	no	Fl-b12-pbe-3-B
+layout	reported	b12	vasp_std	PBE	single point	4	baseline	4	loop_plus	25.9226	26.53324	16	no	Fl-b12-pbe-4-A
+layout	reported	b12	vasp_std	PBE	single point	4	baseline	5	loop_plus	26.1900	26.786475	16	no	Fl-b12-pbe-5-A
+layout	reported	b12	vasp_std	PBE	single point	4	saaski	6	loop_plus	17.6114	18.500178	16	no	Fl-b12-pbe-6-B
+layout	reported	b12	vasp_std	HSE06	fixed work	4	baseline	1	loop_plus	6658.1988	6660.005578	2	no	Fl-b12-hse-1-A
+layout	reported	b12	vasp_std	HSE06	fixed work	4	saaski	2	loop_plus	2995.5577	2997.50359	2	no	Fl-b12-hse-2-B
+layout	reported	g331g	vasp_gam	HSE06	fixed work	4	baseline	1	loop_plus	917.8952	922.357818	2	no	Fl-g331g-hse-1-A
+layout	reported	g331g	vasp_gam	HSE06	fixed work	4	saaski	2	loop_plus	807.6487	812.602078	2	yes	Fl-g331g-hse-2-B
+r2scan	reported	b12	vasp_std	r2SCAN	single point	1	baseline	1	loop_plus	81.4663	82.079451	15	yes	Fm-b12-r2scan-1-A
+r2scan	reported	b12	vasp_std	r2SCAN	single point	1	saaski	2	loop_plus	46.7456	47.710373	15	yes	Fm-b12-r2scan-2-B
+r2scan	reported	b12	vasp_std	r2SCAN	single point	1	saaski	3	loop_plus	46.6430	47.590075	15	yes	Fm-b12-r2scan-3-B
+r2scan	reported	b12	vasp_std	r2SCAN	single point	1	baseline	4	loop_plus	80.7196	81.306859	15	yes	Fm-b12-r2scan-4-A
+r2scan	reported	b12	vasp_std	r2SCAN	single point	1	baseline	5	loop_plus	80.6986	81.287176	15	no	Fm-b12-r2scan-5-A
+r2scan	reported	b12	vasp_std	r2SCAN	single point	1	saaski	6	loop_plus	46.7165	47.676735	15	no	Fm-b12-r2scan-6-B
+r2scan	reported	c14	vasp_std	r2SCAN	single point	1	baseline	1	loop_plus	109.5408	110.172583	23	yes	Fm-c14-r2scan-1-A
+r2scan	reported	c14	vasp_std	r2SCAN	single point	1	saaski	2	loop_plus	78.4777	79.462423	23	yes	Fm-c14-r2scan-2-B
+r2scan	reported	c14	vasp_std	r2SCAN	single point	1	saaski	3	loop_plus	78.4653	79.432314	23	yes	Fm-c14-r2scan-3-B
+r2scan	reported	c14	vasp_std	r2SCAN	single point	1	baseline	4	loop_plus	109.5535	110.264985	23	yes	Fm-c14-r2scan-4-A
+r2scan	reported	c14	vasp_std	r2SCAN	single point	1	baseline	5	loop_plus	111.2273	111.92175	23	yes	Fm-c14-r2scan-5-A
+r2scan	reported	c14	vasp_std	r2SCAN	single point	1	saaski	6	loop_plus	78.4827	79.505361	23	yes	Fm-c14-r2scan-6-B
+r2scan	reported	g331g	vasp_gam	r2SCAN	single point	1	baseline	1	loop_plus	738.4424	742.823894	20	yes	Fm-g331g-r2scan-1-A
+r2scan	reported	g331g	vasp_gam	r2SCAN	single point	1	saaski	2	loop_plus	666.8324	671.734039	20	yes	Fm-g331g-r2scan-2-B
+r2scan	reported	g331g	vasp_gam	r2SCAN	single point	1	saaski	3	loop_plus	667.5869	672.408993	20	yes	Fm-g331g-r2scan-3-B
+r2scan	reported	g331g	vasp_gam	r2SCAN	single point	1	baseline	4	loop_plus	743.7628	748.2484	20	yes	Fm-g331g-r2scan-4-A
+r2scan	reported	g331g	vasp_gam	r2SCAN	single point	1	baseline	5	loop_plus	739.9000	744.296959	20	yes	Fm-g331g-r2scan-5-A
+r2scan	reported	g331g	vasp_gam	r2SCAN	single point	1	saaski	6	loop_plus	667.2039	672.014267	20	yes	Fm-g331g-r2scan-6-B
+ladder	reported	c14	vasp_std	HSE06	fixed work	1	step 1 (v06a-off)	1	loop_plus	2398.6640	2400.821915	2	yes	Fd-c14-hse-1
+ladder	reported	c14	vasp_std	HSE06	fixed work	1	step 2 (v06a-accel-cache)	2	loop_plus	1367.0069	1369.203199	2	yes	Fd-c14-hse-2
+ladder	reported	c14	vasp_std	HSE06	fixed work	1	step 3 (v07r)	3	loop_plus	1162.9209	1165.402935	2	no	Fd-c14-hse-3
+ladder	reported	c14	vasp_std	HSE06	fixed work	1	step 4 (v08s3)	4	loop_plus	1162.7655	1165.199404	2	no	Fd-c14-hse-4
+ladder	reported	c14	vasp_std	HSE06	fixed work	1	step 5 (v08c1)	5	loop_plus	1161.1514	1163.407266	2	yes	Fd-c14-hse-5
+ladder	reported	c14	vasp_std	HSE06	fixed work	1	step 6 (v08d1)	6	loop_plus	1131.4055	1133.630444	2	no	Fd-c14-hse-6
+converged	reported	v331	vasp_gam	HSE06	converged	1	baseline	1	elapsed	4117.1797	4122.044	16	no	Cv-v331-1-A
+converged	reported	v331	vasp_gam	HSE06	converged	1	saaski	2	elapsed	3354.5578	3359.915	16	yes	Cv-v331-2-B
+converged	reported	v331	vasp_gam	HSE06	converged	1	saaski	3	elapsed	3345.8691	3351.154	16	yes	Cv-v331-3-B
+converged	reported	v331	vasp_gam	HSE06	converged	1	baseline	4	elapsed	4107.2961	4112.077	16	yes	Cv-v331-4-A
+converged	reported	v331	vasp_gam	HSE06	converged	1	baseline	5	elapsed	4104.7700	4109.511	16	yes	Cv-v331-5-A
+converged	reported	v331	vasp_gam	HSE06	converged	1	saaski	6	elapsed	3351.0614	3356.363	16	yes	Cv-v331-6-B
+converged	reported	b12k884	vasp_std	HSE06	converged	1	baseline	1	elapsed	52125.9352	52128.731	12	yes	Cv-b12k884-1-A
+converged	reported	b12k884	vasp_std	HSE06	converged	1	saaski	2	elapsed	20338.8913	20341.853	12	yes	Cv-b12k884-2-B
+converged	reported	b12k884	vasp_std	HSE06	converged	1	saaski	3	elapsed	20296.6944	20299.608	12	yes	Cv-b12k884-3-B
+converged	reported	b12k884	vasp_std	HSE06	converged	1	baseline	4	elapsed	52183.5856	52186.420	12	yes	Cv-b12k884-4-A
+converged	reported	b12k884	vasp_std	HSE06	converged	1	baseline	5	elapsed	52960.9073	52963.743	12	yes	Cv-b12k884-5-A
+converged	reported	b12k884	vasp_std	HSE06	converged	1	saaski	6	elapsed	20206.1114	20209.114	12	yes	Cv-b12k884-6-B
+s331	reported	s331	vasp_std	PBE	single point	1	baseline	1	elapsed	4036.2743	4065.426	18	yes	Se-s331-pbe-1-A
+s331	reported	s331	vasp_std	PBE	single point	1	saaski	2	elapsed	3888.9710	3919.298	18	no	Se-s331-pbe-2-B
+s331	reported	s331	vasp_std	PBE	single point	1	saaski	3	elapsed	3921.5857	3952.805	18	yes	Se-s331-pbe-3-B
+s331	reported	s331	vasp_std	PBE	single point	1	baseline	4	elapsed	3997.8987	4026.993	18	no	Se-s331-pbe-4-A
+s331	reported	s331	vasp_std	PBE	single point	1	baseline	5	elapsed	4018.8962	4048.280	18	no	Se-s331-pbe-5-A
+s331	reported	s331	vasp_std	PBE	single point	1	saaski	6	elapsed	3937.1764	3967.245	18	no	Se-s331-pbe-6-B
+s331	reported	s331	vasp_std	HSE06	fixed work	1	baseline	1	elapsed	126252.1310	126282.323	2	no	Se-s331-hse-1-A
+s331	reported	s331	vasp_std	HSE06	fixed work	1	saaski	2	elapsed	62943.2084	62974.395	2	yes	Se-s331-hse-2-B
+powermetrics	reported	v331	vasp_gam	HSE06	converged	1	baseline	1	elapsed	4104.0979	4108.837	16	no	Pw-v331-1-A
+powermetrics	reported	v331	vasp_gam	HSE06	converged	1	saaski	2	elapsed	3340.4689	3345.816	16	yes	Pw-v331-2-B
